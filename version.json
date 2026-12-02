@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "items": {
+  "sha": "307fec1cc1a2be341bdc22293430fbbad9fcd9b359720bf3e8b52ad8e88ecb46",
+  "size": 212303,
+  "url": "https://sungan93.github.io/Avl-tool-k7q3x9/items.json"
+ },
+ "photos": {
+  "sha": "d45e2622f095b33fc3eed5bbddd11336bffcd01631b23b0b4d499249fffd9ba1",
+  "size": 68668223,
+  "url": "https://sungan93.github.io/Avl-tool-k7q3x9/photos.zip"
+ },
+ "exe": {
+  "build": 3,
+  "sha": "cf45e4bc4882bf08cd2b9f40543eae08a026285a65a871a4984dad3e2759ed6b",
+  "size": 80384,
+  "url": "https://sungan93.github.io/Avl-tool-k7q3x9/AVL-Tool-Inventory.exe"
+ },
+ "vehicles": {
+  "sha": "c09f3fe09e03d1bb69d961b0b5a7994a47ebbbb208b48d1de864caada9f8ba92",
+  "size": 10403,
+  "url": "https://sungan93.github.io/Avl-tool-k7q3x9/vehicles.json"
+ },
+ "published": "2026-12-02T12:08:09.000Z"
+}
